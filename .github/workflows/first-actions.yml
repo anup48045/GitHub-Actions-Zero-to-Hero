@@ -1,6 +1,6 @@
 name: My First GitHub Actions # name of the github actions
 
-on: [push]
+on: [push] # On Action
 
 jobs:
   build:
